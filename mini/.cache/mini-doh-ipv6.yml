@@ -2,17 +2,22 @@
     host: public.dns.iij.jp
     addr: 2001:300::5
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510838584Z
+  time: 2026-12-13T21:00:26.532176397Z
 - line:
     host: public.dns.iij.jp
     addr: 2001:300::6
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510838845Z
+  time: 2026-12-13T21:00:26.532177218Z
 - line:
     host: ordns.he.net
     addr: 2001:470:20::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510838985Z
+  time: 2026-12-13T21:00:26.532178971Z
+- line:
+    host: doh.xfinity.com
+    addr: 2001:558:fd00:ca::5
+    extra_hosts: []
+  time: 2026-12-13T21:00:26.532179482Z
 - line:
     host: doh.xfinity.com
     addr: 2001:558:fd00:ca::a
@@ -22,22 +27,28 @@
     host: doh.cox.net
     addr: 2001:578:3f::30
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510839355Z
+  time: 2026-12-13T21:00:26.532179712Z
 - line:
     host: wikimedia-dns.org
     addr: 2001:67c:930::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510839536Z
+  time: 2026-12-13T21:00:26.532180083Z
+- line:
+    host: chromium.dns.nextdns.io
+    addr: 2001:df3:8880:1:b3c:df31:e5a3:1
+    extra_hosts:
+        - firefox.dns.nextdns.io
+  time: 2026-12-13T21:00:26.532180163Z
 - line:
     host: odvr.nic.cz
     addr: 2001:148f:fffe::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510839596Z
+  time: 2026-12-13T21:00:26.532180233Z
 - line:
     host: odvr.nic.cz
     addr: 2001:148f:ffff::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510839646Z
+  time: 2026-12-13T21:00:26.532180313Z
 - line:
     host: chromium.dns.nextdns.io
     addr: 2001:19f0:6401:b0b:5400:5ff:feb5:b25d
@@ -45,31 +56,25 @@
         - firefox.dns.nextdns.io
   time: 2026-12-13T05:50:40.510839706Z
 - line:
-    host: chromium.dns.nextdns.io
-    addr: 2001:19f0:8001:1e9d:5400:2ff:fec8:70cf
-    extra_hosts:
-        - firefox.dns.nextdns.io
-  time: 2026-12-12T13:57:43.206895349Z
-- line:
     host: doh.quickline.ch
     addr: 2001:1a88:10:ffff::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510839966Z
+  time: 2026-12-13T21:00:26.532181144Z
 - line:
     host: doh.quickline.ch
     addr: 2001:1a88:10:ffff::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510840026Z
+  time: 2026-12-13T21:00:26.532181325Z
 - line:
     host: dns64.dns.google
     addr: 2001:4860:4860::64
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510840076Z
+  time: 2026-12-13T21:00:26.532181415Z
 - line:
     host: dns64.dns.google
     addr: 2001:4860:4860::6464
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510840147Z
+  time: 2026-12-13T21:00:26.532181485Z
 - line:
     host: 8888.google
     addr: 2001:4860:4860::8844
@@ -77,7 +82,7 @@
         - dns.google
         - dns.google.com
         - google-public-dns-b.google.com
-  time: 2026-12-13T05:50:40.510840197Z
+  time: 2026-12-13T21:00:26.532181555Z
 - line:
     host: 8888.google
     addr: 2001:4860:4860::8888
@@ -85,7 +90,7 @@
         - dns.google
         - dns.google.com
         - google-public-dns-a.google.com
-  time: 2026-12-13T05:50:40.510840257Z
+  time: 2026-12-13T21:00:26.532181635Z
 - line:
     host: dns.alidns.com
     addr: 2400:3200::1
@@ -634,17 +639,17 @@
         - vipx.alidns.com
         - vipy.alidns.com
         - vipz.alidns.com
-  time: 2026-12-13T05:50:40.510840307Z
+  time: 2026-12-13T21:00:26.532181715Z
 - line:
     host: vip21.alidns.com
     addr: 2400:3200:2000:10::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510840367Z
+  time: 2026-12-13T21:00:26.532181785Z
 - line:
     host: vip22.alidns.com
     addr: 2400:3200:2000:11::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510840417Z
+  time: 2026-12-13T21:00:26.532181865Z
 - line:
     host: dns.alidns.com
     addr: 2400:3200:baba::1
@@ -1193,114 +1198,120 @@
         - vipx.alidns.com
         - vipy.alidns.com
         - vipz.alidns.com
-  time: 2026-12-13T05:50:40.510840908Z
+  time: 2026-12-13T21:00:26.53219832Z
+- line:
+    host: chromium.dns.nextdns.io
+    addr: 2401:c080:2400:174d:5400:3ff:fef3:6dae
+    extra_hosts:
+        - firefox.dns.nextdns.io
+  time: 2026-12-13T21:00:26.5321984Z
 - line:
     host: dns.bebasid.com
     addr: 2406:7540:1600:0:103:155:191:184
     extra_hosts:
         - unfiltered.dns.bebasid.com
-  time: 2026-12-13T05:50:40.510840958Z
+  time: 2026-12-13T21:00:26.532198471Z
 - line:
     host: dns.caliph.dev
     addr: 2406:7540:2500:0:103:155:191:224
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510841018Z
+  time: 2026-12-13T21:00:26.532198551Z
 - line:
     host: vip1.alidns.com
     addr: 2408:4009:500::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510841068Z
+  time: 2026-12-13T21:00:26.532198611Z
 - line:
     host: vip2.alidns.com
     addr: 2408:4009:500::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510841128Z
+  time: 2026-12-13T21:00:26.532198671Z
 - line:
     host: vip23.alidns.com
     addr: 2408:4009:500::3
     extra_hosts:
         - vip3.alidns.com
-  time: 2026-12-13T05:50:40.510841178Z
+  time: 2026-12-13T21:00:26.532198741Z
 - line:
     host: vip24.alidns.com
     addr: 2408:4009:500::4
     extra_hosts:
         - vip4.alidns.com
-  time: 2026-12-13T05:50:40.510841248Z
+  time: 2026-12-13T21:00:26.532198801Z
 - line:
     host: vip25.alidns.com
     addr: 2408:4009:500::5
     extra_hosts:
         - vip5.alidns.com
-  time: 2026-12-13T05:50:40.510841298Z
+  time: 2026-12-13T21:00:26.532198871Z
 - line:
     host: vip26.alidns.com
     addr: 2408:4009:500::6
     extra_hosts:
         - vip6.alidns.com
-  time: 2026-12-13T05:50:40.510841358Z
+  time: 2026-12-13T21:00:26.532205992Z
 - line:
     host: vip27.alidns.com
     addr: 2408:4009:500::7
     extra_hosts:
         - vip7.alidns.com
-  time: 2026-12-13T05:50:40.510841408Z
+  time: 2026-12-13T21:00:26.532206062Z
 - line:
     host: vip28.alidns.com
     addr: 2408:4009:500::8
     extra_hosts:
         - vip8.alidns.com
-  time: 2026-12-13T05:50:40.510841469Z
+  time: 2026-12-13T21:00:26.532206122Z
 - line:
     host: ns1.alidns.com
     addr: 2408:4009:501::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510841519Z
+  time: 2026-12-13T21:00:26.532206182Z
 - line:
     host: ns2.alidns.com
     addr: 2408:4009:501::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510841579Z
+  time: 2026-12-13T21:00:26.532206252Z
 - line:
     host: ns7.alidns.com
     addr: 2408:4009:501::3
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510841629Z
+  time: 2026-12-13T21:00:26.532206312Z
 - line:
     host: ns8.alidns.com
     addr: 2408:4009:501::4
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510841689Z
+  time: 2026-12-13T21:00:26.532206373Z
 - line:
     host: vip9.alidns.com
     addr: 240b:4006::9
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510841739Z
+  time: 2026-12-13T21:00:26.532206433Z
 - line:
     host: vip10.alidns.com
     addr: 240b:4006::10
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510841799Z
+  time: 2026-12-13T21:00:26.532339744Z
 - line:
     host: doh-01.spectrum.com
     addr: 2600:6c7f:f000:202::7
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843081Z
+  time: 2026-12-13T21:00:26.532339834Z
 - line:
     host: doh-02.spectrum.com
     addr: 2600:6c7f:f000:202::8
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843141Z
+  time: 2026-12-13T21:00:26.532340075Z
 - line:
     host: doh-03.spectrum.com
     addr: 2600:6c7f:f000:202::9
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843191Z
+  time: 2026-12-13T21:00:26.532340155Z
 - line:
     host: doh.dns.sb
     addr: 2602:ffbb:100:4::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843251Z
+  time: 2026-12-13T21:00:26.532340225Z
 - line:
     host: chromium.dns.nextdns.io
     addr: 2605:380:58:554::1
@@ -1311,164 +1322,164 @@
     host: cloudflare-dns.com
     addr: 2606:4700::6810:f8f9
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843361Z
+  time: 2026-12-13T21:00:26.532340295Z
 - line:
     host: cloudflare-dns.com
     addr: 2606:4700::6810:f9f9
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843422Z
+  time: 2026-12-13T21:00:26.532340365Z
 - line:
     host: tor.cloudflare-dns.com
     addr: 2606:4700::6812:1cbe
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843472Z
+  time: 2026-12-13T21:00:26.532340425Z
 - line:
     host: tor.cloudflare-dns.com
     addr: 2606:4700::6812:1dbe
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843532Z
+  time: 2026-12-13T21:00:26.532340495Z
 - line:
     host: dns64.cloudflare-dns.com
     addr: 2606:4700:4700::64
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843582Z
+  time: 2026-12-13T21:00:26.532340565Z
 - line:
     host: 1dot1dot1dot1.cloudflare-dns.com
     addr: 2606:4700:4700::1001
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843642Z
+  time: 2026-12-13T21:00:26.532340645Z
 - line:
     host: security.cloudflare-dns.com
     addr: 2606:4700:4700::1002
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843692Z
+  time: 2026-12-13T21:00:26.532340705Z
 - line:
     host: family.cloudflare-dns.com
     addr: 2606:4700:4700::1003
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843752Z
+  time: 2026-12-13T21:00:26.532340776Z
 - line:
     host: 1dot1dot1dot1.cloudflare-dns.com
     addr: 2606:4700:4700::1111
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843802Z
+  time: 2026-12-13T21:00:26.532340846Z
 - line:
     host: security.cloudflare-dns.com
     addr: 2606:4700:4700::1112
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843862Z
+  time: 2026-12-13T21:00:26.532340916Z
 - line:
     host: family.cloudflare-dns.com
     addr: 2606:4700:4700::1113
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843912Z
+  time: 2026-12-13T21:00:26.532340976Z
 - line:
     host: dns64.cloudflare-dns.com
     addr: 2606:4700:4700::6400
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510843972Z
+  time: 2026-12-13T21:00:26.532341046Z
 - line:
     host: dns30.quad9.net
     addr: 2620:0:871:9000::58
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844032Z
+  time: 2026-12-13T21:00:26.532341116Z
 - line:
     host: dns.quad9.net
     addr: 2620:fe::9
     extra_hosts:
         - dns9.quad9.net
-  time: 2026-12-13T05:50:40.510844083Z
+  time: 2026-12-13T21:00:26.532341186Z
 - line:
     host: dns-nosec.quad9.net
     addr: 2620:fe::10
     extra_hosts:
         - dns10.quad9.net
-  time: 2026-12-13T05:50:40.510844143Z
+  time: 2026-12-13T21:00:26.532341256Z
 - line:
     host: dns11.quad9.net
     addr: 2620:fe::11
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844193Z
+  time: 2026-12-13T21:00:26.532341326Z
 - line:
     host: dns12.quad9.net
     addr: 2620:fe::12
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844253Z
+  time: 2026-12-13T21:00:26.532341407Z
 - line:
     host: dns13.quad9.net
     addr: 2620:fe::13
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844303Z
+  time: 2026-12-13T21:00:26.532341477Z
 - line:
     host: dns.quad9.net
     addr: 2620:fe::fe
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844363Z
+  time: 2026-12-13T21:00:26.532341547Z
 - line:
     host: dns9.quad9.net
     addr: 2620:fe::fe:9
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844413Z
+  time: 2026-12-13T21:00:26.532341617Z
 - line:
     host: dns10.quad9.net
     addr: 2620:fe::fe:10
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844473Z
+  time: 2026-12-13T21:00:26.532341677Z
 - line:
     host: dns11.quad9.net
     addr: 2620:fe::fe:11
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844523Z
+  time: 2026-12-13T21:00:26.532341747Z
 - line:
     host: dns12.quad9.net
     addr: 2620:fe::fe:12
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844583Z
+  time: 2026-12-13T21:00:26.532341807Z
 - line:
     host: dns13.quad9.net
     addr: 2620:fe::fe:13
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844633Z
+  time: 2026-12-13T21:00:26.532341877Z
 - line:
     host: dns.opendns.com
     addr: 2620:119:35::35
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844693Z
+  time: 2026-12-13T21:00:26.532341947Z
 - line:
     host: dns.opendns.com
     addr: 2620:119:53::53
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844744Z
+  time: 2026-12-13T21:00:26.532342027Z
 - line:
     host: doh.opendns.com
     addr: 2620:119:fc::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844804Z
+  time: 2026-12-13T21:00:26.532342098Z
 - line:
     host: doh.familyshield.opendns.com
     addr: 2620:119:fc::3
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844854Z
+  time: 2026-12-13T21:00:26.532342198Z
 - line:
     host: doh.dns.apple.com
     addr: 2620:149:9cc::11
     extra_hosts: []
-  time: 2026-12-12T13:57:43.206900085Z
+  time: 2026-12-13T21:00:26.532342268Z
 - line:
     host: doh.dns.apple.com
     addr: 2620:149:9cc::12
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844914Z
+  time: 2026-12-13T21:00:26.532342338Z
 - line:
     host: doh.dns.apple.com
     addr: 2620:149:9cc::13
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510844964Z
+  time: 2026-12-13T21:00:26.532399314Z
 - line:
     host: doh.dns.apple.com
     addr: 2620:149:9cc::16
     extra_hosts: []
-  time: 2026-12-12T13:57:43.206900138Z
+  time: 2026-12-13T21:00:26.532399394Z
 - line:
     host: doh.dns.apple.com
     addr: 2620:149:a0c:3000::1c2
@@ -1483,146 +1494,140 @@
     host: doh.dns.apple.com
     addr: 2620:171:80c::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510847868Z
+  time: 2026-12-13T21:00:26.532399454Z
 - line:
     host: doh.dns.apple.com
     addr: 2620:171:80d::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510847918Z
+  time: 2026-12-13T21:00:26.532399524Z
 - line:
     host: chrome.cloudflare-dns.com
     addr: 2803:f800:53::3
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510847978Z
+  time: 2026-12-13T21:00:26.532399584Z
 - line:
     host: mozilla.cloudflare-dns.com
     addr: 2803:f800:53::4
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848028Z
+  time: 2026-12-13T21:00:26.532399645Z
 - line:
     host: opera.cloudflare-dns.com
     addr: 2803:f800:53::5
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848089Z
+  time: 2026-12-13T21:00:26.532399715Z
 - line:
     host: dns.cloudflare.com
     addr: 2803:f800:53::8
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848139Z
+  time: 2026-12-13T21:00:26.532399775Z
 - line:
     host: odoh.cloudflare-dns.com
     addr: 2803:f800:54::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848199Z
+  time: 2026-12-13T21:00:26.532399835Z
 - line:
     host: dooh.cloudflare-dns.com
     addr: 2803:f800:54::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848259Z
+  time: 2026-12-13T21:00:26.532401607Z
 - line:
     host: common.dot.dns.yandex.net
     addr: 2a02:6b8::feed:ff
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848309Z
+  time: 2026-12-13T21:00:26.532401678Z
 - line:
     host: common.dot.dns.yandex.net
     addr: 2a02:6b8:0:1::feed:ff
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848369Z
+  time: 2026-12-13T21:00:26.532401738Z
 - line:
     host: dns.levonet.sk
     addr: 2a02:6ca3:0:1::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848419Z
+  time: 2026-12-13T21:00:26.532401808Z
 - line:
     host: dns.levonet.sk
     addr: 2a02:6ca3:0:2::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848479Z
+  time: 2026-12-13T21:00:26.532401868Z
 - line:
     host: chrome.cloudflare-dns.com
     addr: 2a06:98c1:52::3
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848529Z
+  time: 2026-12-13T21:00:26.532401928Z
 - line:
     host: mozilla.cloudflare-dns.com
     addr: 2a06:98c1:52::4
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848589Z
+  time: 2026-12-13T21:00:26.532401998Z
 - line:
     host: opera.cloudflare-dns.com
     addr: 2a06:98c1:52::5
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848639Z
+  time: 2026-12-13T21:00:26.532402058Z
 - line:
     host: dns.cloudflare.com
     addr: 2a06:98c1:52::8
     extra_hosts: []
-  time: 2026-12-13T05:50:40.510848699Z
+  time: 2026-12-13T21:00:26.532402118Z
 - line:
     host: odoh.cloudflare-dns.com
     addr: 2a06:98c1:53::1
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084875Z
+  time: 2026-12-13T21:00:26.532402178Z
 - line:
     host: dooh.cloudflare-dns.com
     addr: 2a06:98c1:53::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084881Z
+  time: 2026-12-13T21:00:26.532402248Z
 - line:
     host: family-adblock.bebasid.com
     addr: 2a06:9f44:f3e0:b00b:beba::51d
     extra_hosts:
         - internetsehat.bebasid.com
-  time: 2026-12-13T05:50:40.51084886Z
+  time: 2026-12-13T21:00:26.532402309Z
 - line:
     host: dns.mullvad.net
     addr: 2a07:e340::2
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084892Z
+  time: 2026-12-13T21:00:26.532402379Z
 - line:
     host: adblock.dns.mullvad.net
     addr: 2a07:e340::3
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084897Z
+  time: 2026-12-13T21:00:26.532402439Z
 - line:
     host: base.dns.mullvad.net
     addr: 2a07:e340::4
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084903Z
+  time: 2026-12-13T21:00:26.532402499Z
 - line:
     host: extended.dns.mullvad.net
     addr: 2a07:e340::5
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084908Z
+  time: 2026-12-13T21:00:26.532402569Z
 - line:
     host: family.dns.mullvad.net
     addr: 2a07:e340::6
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084914Z
+  time: 2026-12-13T21:00:26.532402629Z
 - line:
     host: all.dns.mullvad.net
     addr: 2a07:e340::9
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084919Z
+  time: 2026-12-13T21:00:26.532402689Z
 - line:
     host: max.rethinkdns.com
     addr: 2a09:8280:1::1:7432
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084925Z
-- line:
-    host: chromium.dns.nextdns.io
-    addr: 2a0e:6901:201:6:5054:ff:fe21:a3b5
-    extra_hosts:
-        - firefox.dns.nextdns.io
-  time: 2026-12-12T13:57:43.206904396Z
+  time: 2026-12-13T21:00:26.532402759Z
 - line:
     host: dns.adguard.com
     addr: 2a10:50c0::ad1:ff
     extra_hosts: []
-  time: 2026-12-13T05:50:40.5108493Z
+  time: 2026-12-13T21:00:26.532407026Z
 - line:
     host: dns.adguard.com
     addr: 2a10:50c0::ad2:ff
     extra_hosts: []
-  time: 2026-12-13T05:50:40.51084936Z
+  time: 2026-12-13T21:00:26.532407086Z
