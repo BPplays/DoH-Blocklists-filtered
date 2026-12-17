@@ -53,10 +53,10 @@
 2001:8d8:100f:f000::200                  # project-evoex.de
 2001:910:800::12                         # ns0.fdn.fr
 2001:910:800::40                         # ns1.fdn.fr
-2001:9e8:4003:92c2:6b4:feff:fe9b:eb1d    # area51.mywire.org
 2001:9e8:4003:ac54:6b4:feff:fe9b:eb1d    # area51.mywire.org
 2001:9e8:4003:c499:6b4:feff:fe9b:eb1d    # area51.mywire.org
 2001:9e8:4003:dc86:6b4:feff:fe9b:eb1d    # area51.mywire.org
+2001:9e8:4003:f34c:6b4:feff:fe9b:eb1d    # area51.mywire.org
 2001:9e8:4039:7761:21a:8cff:fe43:9654    # adguard.bitteeinbyte.de
 2001:a18:1::29                           # dnspub.restena.lu
 2001:a60::53:1                           # dns.mnet-online.de
@@ -86,8 +86,8 @@
 2001:19f0:5:3bd7:5400:4ff:fe05:da83      # kronos.plan9-dns.com
 2001:19f0:5:6d5c:5400:2ff:feed:db51      # adguard1.jsanagustin.net
 2001:19f0:1000:bed8:5400:5ff:fe89:e131   # xyz01-srv.unrulycitizen.com
-2001:19f0:5001:1faf:5400:2ff:fec8:7d49   # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2001:19f0:6c01:2f4b:5400:3ff:fed9:e6d6   # dns.smartguard.io
+2001:19f0:7001:5e19:5400:2ff:fec8:7b5a   # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2001:19f0:7002:cf2:5400:4ff:fe4a:f0f0    # dns.fullaccesstointernet.jp.eu.org
 2001:19f0:9002:de4:5400:4ff:fe08:7de3    # pluton.plan9-dns.com
 2001:19f0:b001:322:5400:2ff:fe2b:4238    # tor.vasi.li
@@ -128,13 +128,12 @@
 2001:b000:168::1                         # dns.hinet.net
 2001:b000:168::2                         # dns.hinet.net
 2001:b011:d000:ff03:211:32ff:fe79:26cd   # ihctw.synology.me
-2001:b011:d000:ff58:211:32ff:fe79:26cd   # ihctw.synology.me
 2001:b030:1416:ff01::bb                  # dns.tipsy.coffee
 2003:4:e0b0:102:0:4:0:53                 # dns.t53.de
 2003:a:36f:4f00::1                       # dns.faked.org
 2003:5f:c010:1:212:185:200:25            # dns1.conne.net
+2003:180:2::4:0:53                       # dns.telekom.de
 2003:180:2:1000:0:4:0:53                 # dns.telekom.de
-2003:180:2:4000:0:4:0:53                 # dns.telekom.de
 2003:180:2:7000:0:4:0:53                 # dns.telekom.de
 2003:180:2:8100:0:4:0:53                 # dns.telekom.de
 2003:180:2:b000:0:4:0:53                 # dns.telekom.de
@@ -146,7 +145,8 @@
 2400:52e0:1a00::1235:1                   # doh1.b-cdn.net
 2400:52e0:1a00::1236:1                   # doh2.b-cdn.net
 2400:52e0:1a00::1348:1                   # doh2.b-cdn.net
-2400:52e0:1a01::900:1                    # doh1.b-cdn.net, doh2.b-cdn.net
+2400:52e0:1a03::881:1                    # doh2.b-cdn.net
+2400:52e0:1a03::950:1                    # doh1.b-cdn.net
 2400:52e0:1a04::925:1                    # doh2.b-cdn.net
 2400:52e0:1a04::1310:1                   # doh1.b-cdn.net
 2400:6180:0:d0::f7:1001                  # sg-dns1.bancuh.com
@@ -184,7 +184,7 @@
 2403:3a00:107:29:133:167:212:22          # 3jjxxl.tech, callies-online.site, cloudbenders.fun, d2.shabi.icu, greatideasforlife.lol, kavkaz.monster, najiakeji.top, nanopi.cybergroove.net, polisitogel.beauty, polisitogel.hair, qqmcfw.tech, xbcpb668.com
 2403:3a00:201:17:112:78:125:221          # himedns.com, sg.yepdns.com
 2403:3a00:201:1c:49:212:198:36           # adguard.kantinyoyok.xyz, axaxa.fun, dns.kugoapps.com, dns.wibenson.cloud, externalmobiel.lekdijk.online, securedns.vendorvista.xyz, vpn.technicule.info
-2403:3a00:201:1c:49:212:198:51           # johneldenring.lol, las-vegas.privacy-dns.pw, luxembourg.privacy-dns.pw, romania.privacy-dns.pw, switzerland.privacy-dns.pw, united-arab-emirates.privacy-dns.pw
+2403:3a00:201:1c:49:212:198:51           # johneldenring.lol
 2403:3a00:201:1e:49:212:207:51           # adg.yybyy.wiki, ads.hunga1k47.com, ag.brianlee.fun, dns-free.link, dns.mathewakhil.online, quic.lol
 2403:cfc0:1004::b5b:47ff                 # tpe01.dnscry.pt
 2404:c0:b301:20b5:215:18ff:fe01:8131     # dns.velyn.my.id
@@ -324,7 +324,7 @@
 2604:a880:400:d1::b7a:c001               # doh-primary-pool.detoxifypornblocker.com
 2604:a880:800:10::1c1e:1001              # ns.00dani.me
 2604:a880:cad:d0::728b:9001              # tri-dns.net
-2604:abc0:50::12:b002                    # doh.sz-dns.com
+2604:abc0:50::12:b002                    # dns.stevenz.net, doh.sz-dns.com
 2605:80:8:8::                            # ag.ff0x.ca
 2605:3a40:3::17e                         # us-nyc.doh.sb
 2605:6f01:2000:12c::232                  # dns.stevenz.net
@@ -362,7 +362,6 @@
 2607:5300:60:8449:31:ffff:ffff:ffff      # mailer.amlegion.org
 2607:5300:205:200::4b24                  # dns.asysec.com
 2607:9000:700:1030::a                    # phx01.dnscry.pt
-2607:9d00:2000:38::1a6c                  # dns.stevenz.net, doh.sz-dns.com
 2607:a680:4:f003::ec32                   # jax01.dnscry.pt
 2607:a680:6:f016::3a25                   # den01.dnscry.pt
 2607:a680:9:f005::86e7                   # sea01.dnscry.pt
@@ -411,11 +410,12 @@
 2620:149:9c9::120                        # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
 2620:149:9c9::122                        # doh.dns.apple.com
 2620:149:9c9::123                        # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
-2620:149:9cc::11                         # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
-2620:149:9cc::12                         # doh.dns.apple.com
-2620:149:9cc::13                         # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
-2620:149:9cc::15                         # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
-2620:149:9cc::16                         # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
+2620:149:9cb:0:17:132:89:11              # doh.dns.apple.com
+2620:149:9cb:0:17:132:89:12              # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
+2620:149:9cb:0:17:132:89:13              # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
+2620:149:9cb:0:17:132:89:14              # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
+2620:149:9cb:0:17:132:89:15              # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
+2620:149:9cb:0:17:132:89:16              # doh.dns.apple.com
 2620:149:a08:3000::42                    # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
 2620:149:a08:4000::42                    # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
 2620:149:a25:3000::52                    # doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com
@@ -432,6 +432,11 @@
 2620:149:a41:a06::9                      # mask.icloud.com
 2620:149:a41:a07::4                      # mask-h2.icloud.com
 2620:149:a41:a07::5                      # mask.icloud.com
+2620:149:a42:280::2d                     # mask-api.icloud.com
+2620:149:a42:280::35                     # mask-api.icloud.com
+2620:149:a42:280::2:8                    # mask-api.icloud.com
+2620:149:a42:280::2:a                    # mask-api.icloud.com
+2620:149:a42:280::2:b                    # mask-api.icloud.com
 2620:149:a42:607::6                      # mask.icloud.com
 2620:149:a42:607::8                      # mask.icloud.com
 2620:149:a42:607::b                      # mask.icloud.com
@@ -449,25 +454,6 @@
 2620:149:a42:a05::8                      # mask.icloud.com
 2620:149:a42:a05::9                      # mask-h2.icloud.com, mask.icloud.com
 2620:149:a42:aff::2:7                    # mask-api.icloud.com
-2620:149:a43:10b::12                     # mask-h2.icloud.com
-2620:149:a43:10b::13                     # mask-h2.icloud.com
-2620:149:a43:111::5                      # mask-h2.icloud.com, mask.icloud.com
-2620:149:a43:111::6                      # mask-h2.icloud.com
-2620:149:a43:111::7                      # mask-h2.icloud.com
-2620:149:a43:111::8                      # mask-h2.icloud.com, mask.icloud.com
-2620:149:a43:112::4                      # mask-h2.icloud.com
-2620:149:a43:112::5                      # mask.icloud.com
-2620:149:a43:112::6                      # mask.icloud.com
-2620:149:a43:112::8                      # mask.icloud.com
-2620:149:a43:113::7                      # mask-h2.icloud.com
-2620:149:a43:113::8                      # mask.icloud.com
-2620:149:a43:113::9                      # mask.icloud.com
-2620:149:a43:180::e                      # mask-api.icloud.com
-2620:149:a43:180::16                     # mask-api.icloud.com
-2620:149:a43:180::1e                     # mask-api.icloud.com
-2620:149:a43:180::26                     # mask-api.icloud.com
-2620:149:a43:180::2:4                    # mask-api.icloud.com
-2620:149:a43:180::2:5                    # mask-api.icloud.com
 2620:149:1363::4                         # mask-api.icloud.com
 2620:149:1363::b                         # mask-api.icloud.com
 2620:149:1363:1::4                       # mask-h2.icloud.com
@@ -487,7 +473,6 @@
 2620:149:1367:6::13                      # mask-h2.icloud.com, mask.icloud.com
 2620:149:1367:6::16                      # mask-h2.icloud.com, mask.icloud.com
 2620:149:1367:6::1b                      # mask.icloud.com
-2620:149:136c:2::e                       # mask.icloud.com
 2620:149:136e::4                         # mask.icloud.com
 2620:149:136e::5                         # mask.icloud.com
 2620:149:136e:1::4                       # mask.icloud.com
@@ -637,6 +622,19 @@
 2a02:2479:fb:6900::1                     # cloudns.bosco.ovh
 2a02:24d8:71:f194::9                     # adguard.bonis.de
 2a02:24d8:71:f213::86:9                  # adguard.bonis.de
+2a02:26f7:ba:0:ace0:c::                  # mask.icloud.com
+2a02:26f7:ba:0:ace0:d::                  # mask.icloud.com
+2a02:26f7:ba:0:ace0:e::                  # mask-h2.icloud.com
+2a02:26f7:bc:0:ace0:104::                # mask.icloud.com
+2a02:26f7:bc:0:ace0:106::                # mask-h2.icloud.com, mask.icloud.com
+2a02:26f7:bc:0:ace0:109::                # mask-h2.icloud.com
+2a02:26f7:bc:0:ace0:10a::                # mask.icloud.com
+2a02:26f7:160:0:ace0:ca04::              # mask-h2.icloud.com
+2a02:26f7:160:0:ace0:ca0d::              # mask-h2.icloud.com
+2a02:26f7:161:0:ace0:cb07::              # mask-h2.icloud.com, mask.icloud.com
+2a02:26f7:161:0:ace0:cb08::              # mask-h2.icloud.com, mask.icloud.com
+2a02:26f7:161:0:ace0:cb0a::              # mask.icloud.com
+2a02:26f7:161:0:ace0:cb0b::              # mask-h2.icloud.com
 2a02:27ac::1249                          # rix01.dnscry.pt
 2a02:27ae:8000::2a1                      # mil01.dnscry.pt
 2a02:29b8:8001:4::a                      # zrh01.dnscry.pt
@@ -749,7 +747,6 @@
 2a09:8280:1::5b:8a28                     # doh.sunoaki.net
 2a09:a707:169::                          # dns.surfsharkdns.com
 2a09:cd46:f:429e::5                      # dub01.dnscry.pt
-2a0a:4cc0:0:f31::1                       # dns.kescher.at
 2a0a:4cc0:c0:ce1:8893:26ff:fef4:a7e6     # dns.kapite.in
 2a0a:51c0::7fe                           # dns.lars-lehmann.net
 2a0a:51c1:a:ea::                         # dnsbunker.org
@@ -757,6 +754,7 @@
 2a0a:8dc0:6058::a                        # man01.dnscry.pt
 2a0a:8dc0:a067::a                        # abn01.dnscry.pt
 2a0b:3b02:2006:21::3:9                   # nsc.torgues.net
+2a0b:4341:b02:166:5054:ff:fe53:ab1       # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2a0b:4342:1a32:f:5054:ff:fe48:d17f       # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2a0c:3d00:11:21::59:37                   # nsc.torgues.net
 2a0c:4ac1:29::2                          # dns.dnsguard.pub
@@ -779,7 +777,6 @@
 2a0c:9f00:2:d928:6f0a:b4e2::             # tsr01.dnscry.pt
 2a0c:e300::1337                          # dns.aquilenet.fr
 2a0d:1a43:c010:135::                     # us1.dns.lavate.ch
-2a0d:5641:1a30:195:5054:ff:fee0:652d     # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2a0d:8144:0:f6:2915:af:0:18              # omr01.dnscry.pt
 2a0d:9ec2:0:f03d::c49e                   # buh01.dnscry.pt
 2a0d:bbc7::f816:3eff:fe28:137a           # resolver.r0cket.net
